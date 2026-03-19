@@ -1,0 +1,6 @@
+#root {
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  background: #0B3528;
+}
